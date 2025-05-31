@@ -16,6 +16,6 @@
 - [ContractAI Branding Guide](contract_ai_branding_guide)
 
 ## Additional Resources
-- [GitHub Repository](https://github.com/your-org/contractAI)
-- [Project Board](https://github.com/your-org/contractAI/projects)
-- [Discussions](https://github.com/your-org/contractAI/discussions)
+- [GitHub Repository](https://github.com/fleXRPL/contractAI)
+- [Project Board](https://github.com/fleXRPL/contractAI/projects)
+- [Discussions](https://github.com/fleXRPL/contractAI/discussions)
