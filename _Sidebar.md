@@ -32,6 +32,11 @@
 
 - [ContractAI Branding Guide](contract_ai_branding_guide)
 
+## Reference Implementations
+
+- [CloudOpsAI Repository](https://github.com/fleXRPL/CloudOpsAI)
+- [CloudOpsAI Wiki](https://github.com/fleXRPL/CloudOpsAI/wiki)
+
 ## Additional Resources
 
 - [GitHub Repository](https://github.com/fleXRPL/contractAI)

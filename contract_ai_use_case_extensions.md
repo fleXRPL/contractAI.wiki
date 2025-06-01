@@ -8,6 +8,8 @@ While Contract AI provides a comprehensive Technology Success Platform for gener
 
 The platform's AWS Bedrock + Kendra foundation provides the perfect extensibility framework, allowing both Contract AI and customer development teams to build specialized agents that leverage the core institutional memory while addressing specific operational domains.
 
+For a practical example of platform extension implementation, see the [CloudOpsAI](https://github.com/fleXRPL/CloudOpsAI) project and its [documentation](https://github.com/fleXRPL/CloudOpsAI/wiki).
+
 ## Platform Extensibility Architecture
 
 ### Core Extension Framework
@@ -53,7 +55,7 @@ The platform's AWS Bedrock + Kendra foundation provides the perfect extensibilit
 
 ### 1. Cloud Operations and Infrastructure Management
 
-Building on the CloudOpsAI foundation, these agents focus on specific cloud operational scenarios:
+Building on the [CloudOpsAI](https://github.com/fleXRPL/CloudOpsAI) foundation (see [implementation details](https://github.com/fleXRPL/CloudOpsAI/wiki)), these agents focus on specific cloud operational scenarios:
 
 #### Multi-Cloud Management Agent
 
@@ -64,6 +66,8 @@ Building on the CloudOpsAI foundation, these agents focus on specific cloud oper
 - **Cost Optimization**: Automated right-sizing and resource optimization
 - **Security Posture**: Consistent security policies across all platforms
 - **Disaster Recovery**: Automated failover and backup coordination
+
+**Implementation Reference**: See the [CloudOpsAI implementation](https://github.com/fleXRPL/CloudOpsAI) for a practical example of multi-cloud management using the Contract AI platform.
 
 **Implementation Approach**:
 
@@ -557,7 +561,7 @@ spec:
 
 **Customer**: Mid-size SaaS company with AWS, Azure, and GCP infrastructure
 **Challenge**: 40% cloud cost increase with limited visibility across platforms
-**Solution**: Custom multi-cloud optimization agent with automated right-sizing
+**Solution**: Custom multi-cloud optimization agent with automated right-sizing, based on the [CloudOpsAI](https://github.com/fleXRPL/CloudOpsAI) implementation patterns
 **Results**:
 
 - 35% reduction in total cloud costs within 6 months
@@ -631,6 +635,8 @@ spec:
 ## Conclusion
 
 The Contract AI platform's extensibility architecture enables both broad horizontal capabilities and deep vertical specialization. By building on the AWS Bedrock + Kendra foundation, organizations can develop sophisticated, specialized agents that leverage institutional memory while addressing specific operational requirements.
+
+For a practical implementation example, refer to the [CloudOpsAI](https://github.com/fleXRPL/CloudOpsAI) project and its [comprehensive documentation](https://github.com/fleXRPL/CloudOpsAI/wiki), which demonstrates how the platform can be extended for specialized cloud operations use cases.
 
 Whether implemented as Contract AI managed services, hybrid deployments, or customer-developed solutions, the platform provides the flexibility to address any enterprise operational scenario while maintaining the core benefits of persistent AI agents and guaranteed outcomes.
 
