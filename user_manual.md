@@ -4,27 +4,27 @@ _Comprehensive guide for using the ContractAI platform effectively_
 
 ## Overview
 
-This manual provides detailed instructions for using ContractAI, an AI-powered platform for managing technology infrastructure.
+This manual provides detailed instructions for using ContractAI, an AI-powered platform for contract management, analysis, and automation.
 
 ## Platform Architecture
 
 ```mermaid
 graph TD
     A[ContractAI Platform] --> B[User Interface]
-    A --> C[Agent System]
-    A --> D[Knowledge Base]
+    A --> C[Contract Engine]
+    A --> D[AI Services]
 
     B --> B1[Dashboard]
-    B --> B2[Agent Console]
-    B --> B3[Monitoring]
+    B --> B2[Contract Console]
+    B --> B3[Analytics]
 
-    C --> C1[Agent Manager]
-    C --> C2[Action Executor]
-    C --> C3[Alert System]
+    C --> C1[Contract Manager]
+    C --> C2[Workflow Engine]
+    C --> C3[Compliance Checker]
 
-    D --> D1[Document Store]
-    D --> D2[Search Engine]
-    D --> D3[Learning System]
+    D --> D1[Document Analysis]
+    D --> D2[Risk Assessment]
+    D --> D3[Recommendations]
 ```
 
 ## Getting Started
@@ -36,14 +36,14 @@ sequenceDiagram
     participant U as User
     participant L as Login
     participant D as Dashboard
-    participant A as Agent
+    participant C as Contracts
 
     U->>L: Access Platform
     L->>U: Login Form
     U->>L: Enter Credentials
     L->>D: Validate & Redirect
-    D->>A: Load Agent Status
-    A->>D: Return Status
+    D->>C: Load Contract Status
+    C->>D: Return Status
     D->>U: Show Dashboard
 ```
 
@@ -51,59 +51,60 @@ sequenceDiagram
 
 ```mermaid
 graph TD
-    A[Dashboard] --> B[System Status]
-    A --> C[Agent Overview]
+    A[Dashboard] --> B[Contract Status]
+    A --> C[Workflow Overview]
     A --> D[Quick Actions]
 
-    B --> B1[Health Status]
-    B --> B2[Alert Summary]
-    B --> B3[Performance]
+    B --> B1[Active Contracts]
+    B --> B2[Pending Reviews]
+    B --> B3[Expiring Soon]
 
-    C --> C1[Active Agents]
-    C --> C2[Agent Status]
-    C --> C3[Recent Actions]
+    C --> C1[In Progress]
+    C --> C2[Approval Queue]
+    C --> C3[Recent Updates]
 
-    D --> D1[Create Agent]
-    D --> D2[Run Action]
-    D --> D3[View Reports]
+    D --> D1[New Contract]
+    D --> D2[Upload Document]
+    D --> D3[Generate Report]
 ```
 
 ## Key Concepts
 
-### Agent Lifecycle
+### Contract Lifecycle
 
 ```mermaid
 stateDiagram-v2
-    [*] --> Created
-    Created --> Configured
-    Configured --> Deployed
-    Deployed --> Active
+    [*] --> Draft
+    Draft --> Review
+    Review --> Negotiation
+    Negotiation --> Approval
+    Approval --> Active
     Active --> Monitoring
-    Monitoring --> Action
-    Action --> Active
+    Monitoring --> Renewal
+    Renewal --> Review
     Active --> Archived
     Archived --> [*]
 ```
 
-### Knowledge Base Structure
+### Document Management
 
 ```mermaid
 graph TD
-    A[Knowledge Base] --> B[Documents]
-    A --> C[Procedures]
-    A --> D[Policies]
+    A[Document Management] --> B[Contracts]
+    A --> C[Templates]
+    A --> D[Clauses]
 
-    B --> B1[Technical Docs]
-    B --> B2[Runbooks]
-    B --> B3[Architecture]
+    B --> B1[Drafts]
+    B --> B2[Executed]
+    B --> B3[Archived]
 
-    C --> C1[Standard Ops]
-    C --> C2[Emergency]
-    C --> C3[Maintenance]
+    C --> C1[Standard]
+    C --> C2[Custom]
+    C --> C3[Industry]
 
-    D --> D1[Security]
-    D --> D2[Compliance]
-    D --> D3[Governance]
+    D --> D1[Standard]
+    D --> D2[Custom]
+    D --> D3[Compliance]
 ```
 
 ## User Interface
@@ -113,367 +114,269 @@ graph TD
 ```mermaid
 graph TD
     A[Main Menu] --> B[Dashboard]
-    A --> C[Agents]
-    A --> D[Knowledge]
-    A --> E[Monitoring]
+    A --> C[Contracts]
+    A --> D[Workflows]
+    A --> E[Analytics]
 
     B --> B1[Overview]
-    B --> B2[Analytics]
+    B --> B2[Metrics]
     B --> B3[Reports]
 
-    C --> C1[Agent List]
-    C --> C2[Create Agent]
-    C --> C3[Agent Details]
+    C --> C1[Contract List]
+    C --> C2[Create Contract]
+    C --> C3[Contract Details]
 
-    D --> D1[Search]
-    D --> D2[Documents]
-    D --> D3[Procedures]
+    D --> D1[Active]
+    D --> D2[Templates]
+    D --> D3[History]
 
-    E --> E1[Alerts]
-    E --> E2[Metrics]
-    E --> E3[Logs]
+    E --> E1[Performance]
+    E --> E2[Compliance]
+    E --> E3[Risk]
 ```
 
-### Agent Management Interface
+### Contract Management Interface
 
 ```mermaid
 graph TD
-    A[Agent Console] --> B[Configuration]
-    A --> C[Monitoring]
-    A --> D[Actions]
+    A[Contract Console] --> B[Document]
+    A --> C[Workflow]
+    A --> D[Analysis]
 
-    B --> B1[Basic Settings]
-    B --> B2[Capabilities]
-    B --> B3[Knowledge]
+    B --> B1[Editor]
+    B --> B2[Version]
+    B --> B3[Attachments]
 
     C --> C1[Status]
-    C --> C2[Metrics]
-    C --> C3[Logs]
+    C --> C2[Approvals]
+    C --> C3[History]
 
-    D --> D1[Execute]
-    D --> D2[Schedule]
-    D --> D3[History]
+    D --> D1[Risk]
+    D --> D2[Compliance]
+    D --> D3[Recommendations]
 ```
 
-## Agent Management
+## Contract Management
 
-### Agent Creation Flow
+### Contract Creation Flow
 
 ```mermaid
 sequenceDiagram
     participant U as User
     participant C as Console
-    participant V as Validator
-    participant D as Deployer
+    participant T as Template
+    participant W as Workflow
 
-    U->>C: Create Agent
-    C->>U: Show Form
-    U->>C: Fill Details
-    C->>V: Validate
-    V->>C: Validation OK
-    C->>D: Deploy
-    D->>C: Deployment Status
+    U->>C: Create Contract
+    C->>T: Select Template
+    T->>C: Load Template
+    C->>U: Show Editor
+    U->>C: Edit Content
+    C->>W: Initiate Workflow
+    W->>C: Workflow Status
     C->>U: Show Status
 ```
 
-### Agent Configuration
+### Contract Configuration
 
 ```mermaid
 graph TD
-    A[Agent Config] --> B[Basic Info]
-    A --> C[Capabilities]
-    A --> D[Resources]
+    A[Contract Config] --> B[Basic Info]
+    A --> C[Parties]
+    A --> D[Terms]
 
-    B --> B1[Name]
-    B --> B2[Description]
-    B --> B3[Environment]
+    B --> B1[Title]
+    B --> B2[Type]
+    B --> B3[Status]
 
-    C --> C1[Monitoring]
-    C --> C2[Actions]
-    C --> C3[Learning]
+    C --> C1[Primary]
+    C --> C2[Counterparties]
+    C --> C3[Signatories]
 
-    D --> D1[Compute]
-    D --> D2[Storage]
-    D --> D3[Network]
+    D --> D1[Duration]
+    D --> D2[Value]
+    D --> D3[Conditions]
 ```
 
-## Knowledge Base
+## Workflow Management
 
-### Document Management
+### Workflow Types
 
 ```mermaid
 graph TD
-    A[Document Mgmt] --> B[Add]
-    A --> C[Update]
-    A --> D[Search]
+    A[Workflows] --> B[Creation]
+    A --> C[Review]
+    A --> D[Approval]
 
-    B --> B1[Upload]
-    B --> B2[Create]
+    B --> B1[Draft]
+    B --> B2[Template]
     B --> B3[Import]
 
-    C --> C1[Edit]
-    C --> C2[Version]
-    C --> C3[Review]
+    C --> C1[Legal]
+    C --> C2[Business]
+    C --> C3[Compliance]
 
-    D --> D1[Full Text]
-    D --> D2[Tags]
-    D --> D3[Filters]
+    D --> D1[Internal]
+    D --> D2[External]
+    D --> D3[Final]
 ```
 
-### Search Workflow
+### Workflow Process
 
 ```mermaid
 sequenceDiagram
     participant U as User
-    participant S as Search
-    participant K as Knowledge Base
+    participant W as Workflow
+    participant R as Reviewers
+    participant A as Approvers
+
+    U->>W: Initiate
+    W->>R: Assign Review
+    R->>W: Review Complete
+    W->>A: Request Approval
+    A->>W: Approve/Reject
+    W->>U: Update Status
+```
+
+## Document Analysis
+
+### Analysis Features
+
+```mermaid
+graph TD
+    A[Analysis] --> B[Content]
+    A --> C[Risk]
+    A --> D[Compliance]
+
+    B --> B1[Extraction]
+    B --> B2[Comparison]
+    B --> B3[Summary]
+
+    C --> C1[Assessment]
+    C --> C2[Scoring]
+    C --> C3[Recommendations]
+
+    D --> D1[Check]
+    D --> D2[Validation]
+    D --> D3[Reporting]
+```
+
+### Analysis Process
+
+```mermaid
+sequenceDiagram
+    participant D as Document
+    participant A as Analyzer
     participant R as Results
-
-    U->>S: Enter Query
-    S->>K: Search Request
-    K->>R: Process Results
-    R->>S: Return Matches
-    S->>U: Display Results
-    U->>S: Refine Query
-    S->>K: New Search
-    K->>R: Updated Results
-    R->>U: Show Refined
-```
-
-## Monitoring and Alerts
-
-### Monitoring Dashboard
-
-```mermaid
-graph TD
-    A[Monitoring] --> B[System Health]
-    A --> C[Performance]
-    A --> D[Alerts]
-
-    B --> B1[Status]
-    B --> B2[Components]
-    B --> B3[Services]
-
-    C --> C1[Metrics]
-    C --> C2[Trends]
-    C --> C3[Reports]
-
-    D --> D1[Active]
-    D --> D2[History]
-    D --> D3[Rules]
-```
-
-### Alert Management
-
-```mermaid
-sequenceDiagram
-    participant S as System
-    participant A as Alert
-    participant N as Notification
     participant U as User
 
-    S->>A: Detect Issue
-    A->>N: Create Alert
-    N->>U: Send Notification
-    U->>A: Acknowledge
-    A->>S: Update Status
-    S->>A: Monitor Resolution
-    A->>U: Resolution Update
-```
-
-## Workflows
-
-### Standard Workflow
-
-```mermaid
-graph TD
-    A[Workflow] --> B[Trigger]
-    A --> C[Action]
-    A --> D[Resolution]
-
-    B --> B1[Alert]
-    B --> B2[Schedule]
-    B --> B3[Manual]
-
-    C --> C1[Agent Action]
-    C --> C2[User Action]
-    C --> C3[System Action]
-
-    D --> D1[Verify]
-    D --> D2[Document]
-    D --> D3[Close]
-```
-
-### Incident Response
-
-```mermaid
-sequenceDiagram
-    participant A as Alert
-    participant R as Response
-    participant T as Team
-    participant S as System
-
-    A->>R: Trigger
-    R->>T: Notify
-    T->>R: Acknowledge
-    R->>S: Execute Action
-    S->>R: Action Result
-    R->>T: Update Status
-    T->>R: Verify
-    R->>A: Resolve
-```
-
-## Security and Compliance
-
-### Access Control
-
-```mermaid
-graph TD
-    A[Access Control] --> B[Users]
-    A --> C[Roles]
-    A --> D[Permissions]
-
-    B --> B1[Admin]
-    B --> B2[Operator]
-    B --> B3[Viewer]
-
-    C --> C1[System Admin]
-    C --> C2[Agent Admin]
-    C --> C3[User]
-
-    D --> D1[Create]
-    D --> D2[Modify]
-    D --> D3[View]
-```
-
-### Compliance Workflow
-
-```mermaid
-sequenceDiagram
-    participant U as User
-    participant S as System
-    participant A as Audit
-    participant C as Compliance
-
-    U->>S: Action
-    S->>A: Log Action
-    A->>C: Check Compliance
-    C->>S: Compliance Status
-    S->>U: Action Result
-    A->>C: Generate Report
-```
-
-## Troubleshooting
-
-### Support Process
-
-```mermaid
-graph TD
-    A[Need Help?] --> B{Check Docs}
-    B -->|Yes| C[Search Wiki]
-    B -->|No| D[Contact Support]
-
-    C --> E{Found Solution?}
-    E -->|Yes| F[Apply Fix]
-    E -->|No| D
-
-    D --> G[Create Ticket]
-    G --> H[Support Review]
-    H --> I[Resolution]
-
-    F --> J{Issue Resolved?}
-    J -->|Yes| K[Update Docs]
-    J -->|No| D
-```
-
-### Common Issues
-
-```mermaid
-graph TD
-    A[Common Issues] --> B[Access]
-    A --> C[Performance]
-    A --> D[Integration]
-
-    B --> B1[Login]
-    B --> B2[Permissions]
-    B --> B3[Session]
-
-    C --> C1[Slow Response]
-    C --> C2[High Load]
-    C --> C3[Timeout]
-
-    D --> D1[API]
-    D --> D2[Webhook]
-    D --> D3[Agent]
+    D->>A: Submit
+    A->>R: Process
+    R->>U: Show Analysis
+    U->>A: Request Details
+    A->>R: Generate Report
+    R->>U: Display Report
 ```
 
 ## Best Practices
 
-### Platform Usage
+### Contract Management
 
 ```mermaid
 graph TD
-    A[Best Practices] --> B[Setup]
-    A --> C[Operation]
+    A[Best Practices] --> B[Creation]
+    A --> C[Review]
+    A --> D[Management]
+
+    B --> B1[Templates]
+    B --> B2[Clauses]
+    B --> B3[Versioning]
+
+    C --> C1[Process]
+    C --> C2[Checklist]
+    C --> C3[Approval]
+
+    D --> D1[Storage]
+    D --> D2[Access]
+    D --> D3[Retention]
+```
+
+### Implementation
+
+```mermaid
+graph TD
+    A[Implementation] --> B[Setup]
+    A --> C[Training]
     A --> D[Maintenance]
 
     B --> B1[Configuration]
-    B --> B2[Security]
-    B --> B3[Backup]
+    B --> B2[Integration]
+    B --> B3[Testing]
 
-    C --> C1[Monitoring]
-    C --> C2[Alerts]
-    C --> C3[Actions]
+    C --> C1[Users]
+    C --> C2[Processes]
+    C --> C3[Workflows]
 
     D --> D1[Updates]
-    D --> D2[Cleanup]
-    D --> D3[Review]
+    D --> D2[Backup]
+    D --> D3[Support]
 ```
 
-### Security Practices
+## Tools
+
+### Platform Tools
 
 ```mermaid
 graph TD
-    A[Security] --> B[Access]
-    A --> C[Data]
-    A --> D[System]
+    A[Tools] --> B[Editor]
+    A --> C[Analysis]
+    A --> D[Reporting]
 
-    B --> B1[Authentication]
-    B --> B2[Authorization]
-    B --> B3[Audit]
+    B --> B1[Document]
+    B --> B2[Template]
+    B --> B3[Version]
 
-    C --> C1[Encryption]
-    C --> C2[Backup]
-    C --> C3[Retention]
+    C --> C1[AI]
+    C --> C2[Risk]
+    C --> C3[Compliance]
 
-    D --> D1[Updates]
-    D --> D2[Monitoring]
-    D --> D3[Compliance]
+    D --> D1[Standard]
+    D --> D2[Custom]
+    D --> D3[Export]
 ```
 
-## Additional Resources
-
-### Learning Resources
+### Tool Flow
 
 ```mermaid
-graph TD
-    A[Resources] --> B[Documentation]
-    A --> C[Training]
-    A --> D[Support]
+sequenceDiagram
+    participant U as User
+    participant T as Tools
+    participant P as Process
+    participant R as Results
 
-    B --> B1[User Manual]
-    B --> B2[API Docs]
-    B --> B3[Examples]
-
-    C --> C1[Tutorials]
-    C --> C2[Videos]
-    C --> C3[Workshops]
-
-    D --> D1[Help Desk]
-    D --> D2[Community]
-    D --> D3[Updates]
+    U->>T: Select Tool
+    T->>P: Execute
+    P->>R: Generate
+    R->>U: Display
 ```
 
 ---
 
 _Need help? Contact our support team at support@contractai.com or visit our [Support Portal](https://support.contractai.com)_
+
+## Next Steps
+
+1. Review manual
+2. Set up account
+3. Create first contract
+4. Configure workflows
+5. Set up templates
+6. Train team
+
+## Additional Resources
+
+- [User Roles & Permissions](user_roles_permissions)
+- [User Interface Guide](user_interface_guide)
+- [Workflow Guide](workflow_guide)
+- [Training Resources](training_resources)
+- [Support Portal](https://support.contractai.com)
